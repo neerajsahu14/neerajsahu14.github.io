@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.neerajsahu.easydrop",
+      "sha256_cert_fingerprints": [
+        "4F:83:B5:1B:9D:0B:23:5B:81:AD:C1:0A:A8:F4:6C:D5:FA:22:94:73:DA:85:44:82:D0:CC:13:44:8E:7B:A9:5C"
+      ]
+    }
+  }
+]
